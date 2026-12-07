@@ -18,6 +18,13 @@
     "href": "index.html",
     "title": "sportsblog",
     "section": "",
-    "text": "Is Bull Riding More About the Rider or the Bull?\n\n\n\nbullriding\n\nbulls\n\nriders\n\n\n\n\n\n\n\n\n\n\n\nNov 13, 2026\n\n\nElley Engelhaupt\n\n\n\n\n\nNo matching items"
+    "text": "Does a Strong Start Lead to a Mirrorball Win on Dancing With The Stars?\n\n\n\ndancing\n\nstars\n\nscoring\n\n\n\n\n\n\n\n\n\n\n\nDec 1, 2026\n\n\nElley Engelhaupt\n\n\n\n\n\n\n\n\n\n\n\n\nIs Bull Riding More About the Rider or the Bull?\n\n\n\nbullriding\n\nbulls\n\nriders\n\n\n\n\n\n\n\n\n\n\n\nNov 13, 2026\n\n\nElley Engelhaupt\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/index.html",
+    "href": "posts/index.html",
+    "title": "Does a Strong Start Lead to a Mirrorball Win on Dancing With The Stars?",
+    "section": "",
+    "text": "Dancing With The Stars is a television show that began back in 2005, celebrities are paired with pro dancers and compete for typically 10 - 11 weeks to determine who will win the Mirrorball trophy.\nDuring the competition there are usually 3 - 4 judges that can score the routine out of ten points. While judges’ scores create a leaderboard, they do not fully determine who is allowed to move on to the next week or who wins the show because the fans at home are allowed to vote for their favorite couples by sending a text to a phone number.\nMy question pertains to the beginning of the Dancing With The Stars season, does the couple with the highest score in week one end up in the finale or winning the season completely. To answer this question I have data from seasons 1 - 32.\n\n\nCode\nlibrary(tidyverse)\n\n\n── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──\n✔ dplyr     1.2.1     ✔ readr     2.2.0\n✔ forcats   1.0.1     ✔ stringr   1.6.0\n✔ ggplot2   4.0.3     ✔ tibble    3.3.1\n✔ lubridate 1.9.5     ✔ tidyr     1.3.2\n✔ purrr     1.2.2     \n── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──\n✖ dplyr::filter() masks stats::filter()\n✖ dplyr::lag()    masks stats::lag()\nℹ Use the conflicted package (&lt;http://conflicted.r-lib.org/&gt;) to force all conflicts to become errors\n\n\nCode\nlibrary(tidyr)"
   }
 ]
